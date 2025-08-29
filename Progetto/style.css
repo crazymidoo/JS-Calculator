@@ -21,6 +21,7 @@ body{
     text-align: left;
     border: none;
     background-color: hsl(0, 0%, 20%);
+    color:white /*Ciò che appare nel display sarà di colore bianco*/
 }
 
 #keys{ /*Keys contiene tutti i bottoni*/
