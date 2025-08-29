@@ -1,0 +1,63 @@
+body{
+    margin: 0; /*Rimuoviamo il margine*/
+    display: flex;
+    justify-content: center;
+    align-items: center; /*Allineamo tutti gli elementi del body al centro della pagina*/
+    height: 100vh;
+    background-color: hsl(0, 0%, 95%);
+}
+#calculator{
+    font-family: Arial, sans-serif;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+#display{ /*Display della calcolatrice*/
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: hsl(0, 0%, 20%);
+}
+
+#keys{ /*Keys contiene tutti i bottoni*/
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /*Sistemiamo i bottoni in 4 colonne, 1fr (Fractional Unit) è la distanza tra i bottoni*/
+    gap: 10px;
+    padding: 25px;
+}
+
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer; /*Quando passo il cursore sopra un bottone cambia lo stile in pointer*/
+}
+
+button:hover{
+    background-color: hsl(0, 0%, 40%); /*Quando passo il cursore su un bottone cambia colore*/
+}
+
+button:active{
+    background-color: hsl(0, 0%, 50%); /*Quando clicco su un bottone diventa ancora più chiaro*/
+}
+
+.operator-btn{ /*Modifichiamo il colore degli "operator-btn"*/
+    background-color: hsl(35, 100%, 55%);
+}
+
+.operator-btn:hover{ /*Quando passo il cursore su questo tipo di bottone cambia colore*/
+    background-color: hsl(35, 100%, 65%);
+}
+
+.operator-btn:active{
+    background-color: hsl(35, 100%, 75%); /*Quando clicco su un bottone diventa ancora più chiaro*/
+}
